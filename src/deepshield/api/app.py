@@ -129,7 +129,7 @@ class _BackendState:
         return ws, cfg
 
     def resolve_checkpoint_selection(self, cfg: ProjectConfig) -> dict[str, Any]:
-        """Mirror Streamlit checkpoint discovery automatically (prefer ragmf_full)."""
+        """Automatically discover trained checkpoints, preferring ragmf_full."""
         discovered = discover_checkpoints(cfg.paths.checkpoints_dir)
         fusion_opts = discovered["fusion"]
         if fusion_opts:

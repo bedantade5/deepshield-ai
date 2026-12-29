@@ -168,26 +168,6 @@ class TestInferencePipelineAndDashboard(unittest.TestCase):
             self.assertEqual(indep_res.checkpoint_info["mode"], "independent_branches_late_fusion")
             self.assertIsNotNone(ragmf_res["checkpoint_path"])
 
-    def test_streamlit_dashboard_renders_all_pages(self) -> None:
-        from streamlit.testing.v1 import AppTest
-
-        app_path = _SRC_DIR / "deepshield" / "app" / "streamlit_app.py"
-        at = AppTest.from_file(str(app_path), default_timeout=15)
-        at.run()
-        self.assertFalse(at.exception, f"Streamlit app raised exception: {at.exception}")
-        self.assertTrue(len(at.title) >= 1)
-
-        for page_name in (
-            "Detailed Analysis",
-            "Temporal Inspection",
-            "Model and Project Information",
-            "Video Analysis",
-        ):
-            at.sidebar.radio[0].set_value(page_name).run()
-            self.assertFalse(
-                at.exception, f"Page {page_name!r} raised exception: {at.exception}"
-            )
-
 
 if __name__ == "__main__":
     unittest.main()

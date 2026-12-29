@@ -12,4 +12,4 @@ Build **DeepShield AI**, an end-to-end multimodal detection system evaluated on 
 3. Independent visual scene (CNN / CNN+GRU) and environmental audio (Log-Mel CNN / optional Wav2Vec2) detectors.
 4. An environmental audio–visual correspondence branch modeling whether soundtracks match visual scene dynamics.
 5. **Reliability-Aware Gated Multimodal Fusion (RAGMF)** that modulates modality contributions using visual scene and audio quality indicators.
-6. An interactive Streamlit dashboard with visual Grad-CAM overlays, spectrograms, exploratory interval inspection, and downloadable reports.
+6. An interactive Next.js + FastAPI web application with visual Grad-CAM overlays, spectrograms, exploratory interval inspection, experiment benchmarks, and downloadable reports.

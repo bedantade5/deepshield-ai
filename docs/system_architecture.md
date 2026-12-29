@@ -19,6 +19,7 @@
   - `ConcatenationFusionHead`
   - `RAGMFFusionHead` (quality-conditioned learned softmax gates over `[visual, audio, sync]` with availability masking).
 
-## 3. Inference, Explainability & Web Dashboard
+## 3. Inference, Explainability & Web Application
 - **Inference (`src/deepshield/inference/analyzer.py`)**: `DeepShieldAnalyzer` runs container validation, scene & audio preprocessing, trained checkpoint inference, scene Grad-CAM (`gradcam.py`), Log-Mel band/saliency analysis (`audio_explanation.py`), exploratory window scoring (`windowing.py`), and HTML/JSON/Markdown report export (`report.py`).
-- **Dashboard (`src/deepshield/app/streamlit_app.py`)**: Multipage Streamlit app covering Video Analysis, Detailed Analysis, Exploratory Temporal Inspection, and Model & Project Information.
+- **FastAPI Backend (`src/deepshield/api/app.py`)**: Serves workspace/checkpoint discovery, multimodal video upload analysis, PNG evaluation figures, experiment tables, and downloadable HTML/JSON/Markdown reports over HTTP (`deepshield serve-api`).
+- **Next.js Frontend (`frontend/`)**: Interactive React + Tailwind CSS + shadcn/ui + Recharts web app featuring Video Analysis (upload/player, radial gauges, 5-class probabilities, Detailed Analysis, Temporal Inspection) and Model & Project Information (`/about` with live workspace switching between `Expanded` and `Baseline` results).
