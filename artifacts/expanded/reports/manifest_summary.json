@@ -1,0 +1,28 @@
+{
+  "dataset_source": "WailyWang/VCapAV",
+  "manifest_path": "data\\manifests\\vcapav_kling242_manifest.csv",
+  "storage_mode": "remote_hf_zip",
+  "included_samples": 1936,
+  "unique_source_ids": 242,
+  "class_counts": {
+    "BONAFIDE": 242,
+    "SYNTHETIC_AUDIO_T2A": 726,
+    "SYNTHETIC_AUDIO_V2A": 484,
+    "SYNTHETIC_AV": 242,
+    "SYNTHETIC_VIDEO_T2V": 242
+  },
+  "generator_counts": {
+    "audiocraft": 242,
+    "audioldm1": 242,
+    "audioldm2": 242,
+    "real": 484,
+    "v2a_mapper": 242,
+    "v2a_mlp": 242,
+    "v2a_mlp_kling": 242
+  },
+  "group_id_source_counts": {
+    "video_source_id": 1936
+  },
+  "missing_source_id_count": 0,
+  "warnings": []
+}

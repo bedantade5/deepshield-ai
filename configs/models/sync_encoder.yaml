@@ -1,0 +1,8 @@
+# Audio-Visual Scene-Correspondence Synchronization Encoder Configuration
+n_mels: 80
+embedding_dim: 128
+hidden_dim: 128
+dropout: 0.2
+shift_min_frames: 15
+shift_max_frames: 90
+contrastive_margin: 0.3

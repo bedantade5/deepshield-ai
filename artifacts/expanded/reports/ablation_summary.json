@@ -1,0 +1,2168 @@
+{
+  "seed": 42,
+  "table": [
+    {
+      "experiment": "visual_only",
+      "eval_scope": "binary_visual",
+      "accuracy": 0.875,
+      "balanced_accuracy": 0.916667,
+      "macro_precision": 0.833333,
+      "macro_recall": 0.916667,
+      "macro_f1": 0.854545,
+      "roc_auc": 1.0,
+      "pr_auc": 1.0,
+      "ece": null,
+      "brier_score": null,
+      "checkpoint_path": "D:\\Projects\\deepshield-ai\\artifacts\\expanded\\checkpoints\\suite_visual_only_best.pt"
+    },
+    {
+      "experiment": "audio_only",
+      "eval_scope": "binary_audio",
+      "accuracy": 0.8125,
+      "balanced_accuracy": 0.763889,
+      "macro_precision": 0.750549,
+      "macro_recall": 0.763889,
+      "macro_f1": 0.75662,
+      "roc_auc": 0.824074,
+      "pr_auc": 0.937601,
+      "ece": null,
+      "brier_score": null,
+      "checkpoint_path": "D:\\Projects\\deepshield-ai\\artifacts\\expanded\\checkpoints\\suite_audio_only_best.pt"
+    },
+    {
+      "experiment": "late_fusion",
+      "eval_scope": "5class_multimodal",
+      "accuracy": 0.479167,
+      "balanced_accuracy": 0.544444,
+      "macro_precision": 0.393333,
+      "macro_recall": 0.544444,
+      "macro_f1": 0.44693,
+      "roc_auc": 0.828466,
+      "pr_auc": 0.598931,
+      "ece": 0.186626,
+      "brier_score": 0.640118,
+      "mean_modality_weights": [
+        0.5,
+        0.5,
+        0.0
+      ],
+      "checkpoint_path": "D:\\Projects\\deepshield-ai\\artifacts\\expanded\\checkpoints\\suite_late_fusion_best.pt"
+    },
+    {
+      "experiment": "concat_fusion",
+      "eval_scope": "5class_multimodal",
+      "accuracy": 0.541667,
+      "balanced_accuracy": 0.6,
+      "macro_precision": 0.547619,
+      "macro_recall": 0.6,
+      "macro_f1": 0.542352,
+      "roc_auc": 0.859286,
+      "pr_auc": 0.664014,
+      "ece": 0.160084,
+      "brier_score": 0.625735,
+      "mean_modality_weights": [
+        0.3333,
+        0.3333,
+        0.3333
+      ],
+      "checkpoint_path": "D:\\Projects\\deepshield-ai\\artifacts\\expanded\\checkpoints\\suite_concat_fusion_best.pt"
+    },
+    {
+      "experiment": "ragmf_no_sync",
+      "eval_scope": "5class_multimodal",
+      "accuracy": 0.604167,
+      "balanced_accuracy": 0.616667,
+      "macro_precision": 0.585621,
+      "macro_recall": 0.616667,
+      "macro_f1": 0.579048,
+      "roc_auc": 0.853386,
+      "pr_auc": 0.63,
+      "ece": 0.16333,
+      "brier_score": 0.590203,
+      "mean_modality_weights": [
+        0.4382,
+        0.5618,
+        0.0
+      ],
+      "checkpoint_path": "D:\\Projects\\deepshield-ai\\artifacts\\expanded\\checkpoints\\suite_ragmf_no_sync_best.pt"
+    },
+    {
+      "experiment": "ragmf_no_quality_gating",
+      "eval_scope": "5class_multimodal",
+      "accuracy": 0.583333,
+      "balanced_accuracy": 0.616667,
+      "macro_precision": 0.590303,
+      "macro_recall": 0.616667,
+      "macro_f1": 0.574508,
+      "roc_auc": 0.841971,
+      "pr_auc": 0.634821,
+      "ece": 0.210295,
+      "brier_score": 0.63487,
+      "mean_modality_weights": [
+        0.3427,
+        0.4967,
+        0.1605
+      ],
+      "checkpoint_path": "D:\\Projects\\deepshield-ai\\artifacts\\expanded\\checkpoints\\suite_ragmf_no_quality_gating_best.pt"
+    },
+    {
+      "experiment": "ragmf_full",
+      "eval_scope": "5class_multimodal",
+      "accuracy": 0.604167,
+      "balanced_accuracy": 0.616667,
+      "macro_precision": 0.585621,
+      "macro_recall": 0.616667,
+      "macro_f1": 0.579048,
+      "roc_auc": 0.857209,
+      "pr_auc": 0.642136,
+      "ece": 0.193684,
+      "brier_score": 0.593264,
+      "mean_modality_weights": [
+        0.3856,
+        0.4846,
+        0.1298
+      ],
+      "checkpoint_path": "D:\\Projects\\deepshield-ai\\artifacts\\expanded\\checkpoints\\suite_ragmf_full_best.pt"
+    }
+  ],
+  "unimodal": {
+    "visual_only": {
+      "run_name": "suite_visual_only",
+      "best_epoch": 1,
+      "best_metric_name": "val_macro_f1",
+      "best_metric_value": 1.0,
+      "checkpoint_path": "D:\\Projects\\deepshield-ai\\artifacts\\expanded\\checkpoints\\suite_visual_only_best.pt",
+      "history_csv_path": "D:\\Projects\\deepshield-ai\\artifacts\\expanded\\logs\\suite_visual_only_history.csv",
+      "pos_weight": 3.0,
+      "val_metrics": {
+        "num_samples": 48,
+        "positive_count": 12,
+        "negative_count": 36,
+        "threshold": 0.5,
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "macro_precision": 1.0,
+        "macro_recall": 1.0,
+        "macro_f1": 1.0,
+        "roc_auc": 1.0,
+        "pr_auc": 1.0,
+        "confusion_matrix": [
+          [
+            36,
+            0
+          ],
+          [
+            0,
+            12
+          ]
+        ]
+      },
+      "test_metrics": {
+        "num_samples": 48,
+        "positive_count": 12,
+        "negative_count": 36,
+        "threshold": 0.5,
+        "accuracy": 0.875,
+        "balanced_accuracy": 0.916667,
+        "precision": 0.666667,
+        "recall": 1.0,
+        "f1": 0.8,
+        "macro_precision": 0.833333,
+        "macro_recall": 0.916667,
+        "macro_f1": 0.854545,
+        "roc_auc": 1.0,
+        "pr_auc": 1.0,
+        "confusion_matrix": [
+          [
+            30,
+            6
+          ],
+          [
+            0,
+            12
+          ]
+        ]
+      }
+    },
+    "audio_only": {
+      "run_name": "suite_audio_only",
+      "best_epoch": 5,
+      "best_metric_name": "val_macro_f1",
+      "best_metric_value": 0.799881,
+      "checkpoint_path": "D:\\Projects\\deepshield-ai\\artifacts\\expanded\\checkpoints\\suite_audio_only_best.pt",
+      "history_csv_path": "D:\\Projects\\deepshield-ai\\artifacts\\expanded\\logs\\suite_audio_only_history.csv",
+      "pos_weight": 0.3333333333333333,
+      "val_metrics": {
+        "num_samples": 48,
+        "positive_count": 36,
+        "negative_count": 12,
+        "threshold": 0.5,
+        "accuracy": 0.854167,
+        "balanced_accuracy": 0.791667,
+        "precision": 0.891892,
+        "recall": 0.916667,
+        "f1": 0.90411,
+        "macro_precision": 0.809582,
+        "macro_recall": 0.791667,
+        "macro_f1": 0.799881,
+        "roc_auc": 0.87037,
+        "pr_auc": 0.958563,
+        "confusion_matrix": [
+          [
+            8,
+            4
+          ],
+          [
+            3,
+            33
+          ]
+        ]
+      },
+      "test_metrics": {
+        "num_samples": 48,
+        "positive_count": 36,
+        "negative_count": 12,
+        "threshold": 0.5,
+        "accuracy": 0.8125,
+        "balanced_accuracy": 0.763889,
+        "precision": 0.885714,
+        "recall": 0.861111,
+        "f1": 0.873239,
+        "macro_precision": 0.750549,
+        "macro_recall": 0.763889,
+        "macro_f1": 0.75662,
+        "roc_auc": 0.824074,
+        "pr_auc": 0.937601,
+        "confusion_matrix": [
+          [
+            8,
+            4
+          ],
+          [
+            5,
+            31
+          ]
+        ]
+      }
+    },
+    "sync_branch": {
+      "run_name": "suite_sync_branch",
+      "best_epoch": 1,
+      "best_metric_value": 0.527778,
+      "checkpoint_path": "D:\\Projects\\deepshield-ai\\artifacts\\expanded\\checkpoints\\suite_sync_branch_best.pt",
+      "history_csv_path": "D:\\Projects\\deepshield-ai\\artifacts\\expanded\\logs\\suite_sync_branch_history.csv",
+      "val_metrics": {
+        "num_samples": 12,
+        "positive_count": 6,
+        "negative_count": 6,
+        "threshold": 0.5,
+        "accuracy": 0.5,
+        "balanced_accuracy": 0.5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "macro_precision": 0.25,
+        "macro_recall": 0.5,
+        "macro_f1": 0.333333,
+        "roc_auc": 0.527778,
+        "pr_auc": 0.616835,
+        "confusion_matrix": [
+          [
+            6,
+            0
+          ],
+          [
+            6,
+            0
+          ]
+        ]
+      },
+      "test_metrics": {
+        "num_samples": 12,
+        "positive_count": 6,
+        "negative_count": 6,
+        "threshold": 0.5,
+        "accuracy": 0.5,
+        "balanced_accuracy": 0.5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "macro_precision": 0.25,
+        "macro_recall": 0.5,
+        "macro_f1": 0.333333,
+        "roc_auc": 0.555556,
+        "pr_auc": 0.57037,
+        "confusion_matrix": [
+          [
+            6,
+            0
+          ],
+          [
+            6,
+            0
+          ]
+        ]
+      }
+    }
+  },
+  "fusion": {
+    "late_fusion": {
+      "run_name": "suite_late_fusion",
+      "fusion_type": "late",
+      "best_epoch": 3,
+      "best_metric_value": 0.573277,
+      "checkpoint_path": "D:\\Projects\\deepshield-ai\\artifacts\\expanded\\checkpoints\\suite_late_fusion_best.pt",
+      "history_csv_path": "D:\\Projects\\deepshield-ai\\artifacts\\expanded\\logs\\suite_late_fusion_history.csv",
+      "val_metrics": {
+        "num_samples": 48,
+        "class_names": [
+          "BONAFIDE",
+          "SYNTHETIC_AUDIO_T2A",
+          "SYNTHETIC_AUDIO_V2A",
+          "SYNTHETIC_VIDEO_T2V",
+          "SYNTHETIC_AV"
+        ],
+        "accuracy": 0.604167,
+        "balanced_accuracy": 0.655556,
+        "macro_precision": 0.548662,
+        "macro_recall": 0.655556,
+        "macro_f1": 0.573277,
+        "weighted_f1": 0.52903,
+        "roc_auc_ovr_macro": 0.870529,
+        "pr_auc_macro": 0.693826,
+        "confusion_matrix": [
+          [
+            5,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            4,
+            14,
+            0,
+            0,
+            0
+          ],
+          [
+            4,
+            8,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            4,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            6
+          ]
+        ],
+        "per_class": {
+          "BONAFIDE": {
+            "support": 6,
+            "precision": 0.384615,
+            "recall": 0.833333,
+            "f1": 0.526316,
+            "roc_auc_ovr": 0.888889,
+            "pr_auc_ovr": 0.491071
+          },
+          "SYNTHETIC_AUDIO_T2A": {
+            "support": 18,
+            "precision": 0.608696,
+            "recall": 0.777778,
+            "f1": 0.682927,
+            "roc_auc_ovr": 0.831481,
+            "pr_auc_ovr": 0.684473
+          },
+          "SYNTHETIC_AUDIO_V2A": {
+            "support": 12,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "roc_auc_ovr": 0.648148,
+            "pr_auc_ovr": 0.386842
+          },
+          "SYNTHETIC_VIDEO_T2V": {
+            "support": 6,
+            "precision": 1.0,
+            "recall": 0.666667,
+            "f1": 0.8,
+            "roc_auc_ovr": 0.992063,
+            "pr_auc_ovr": 0.948413
+          },
+          "SYNTHETIC_AV": {
+            "support": 6,
+            "precision": 0.75,
+            "recall": 1.0,
+            "f1": 0.857143,
+            "roc_auc_ovr": 0.992063,
+            "pr_auc_ovr": 0.958333
+          }
+        }
+      },
+      "val_calibration": {
+        "n_bins": 10,
+        "num_samples": 48,
+        "ece": 0.196429,
+        "mce": 0.726199,
+        "brier_score": 0.564564,
+        "bin_centers": [
+          0.05,
+          0.15,
+          0.25,
+          0.35,
+          0.45,
+          0.55,
+          0.65,
+          0.75,
+          0.85,
+          0.95
+        ],
+        "bin_accuracies": [
+          null,
+          null,
+          1.0,
+          0.48,
+          0.857143,
+          0.5,
+          1.0,
+          0.5,
+          null,
+          null
+        ],
+        "bin_confidences": [
+          null,
+          null,
+          0.273801,
+          0.35311,
+          0.426303,
+          0.542839,
+          0.666602,
+          0.752293,
+          null,
+          null
+        ],
+        "bin_counts": [
+          0,
+          0,
+          1,
+          25,
+          7,
+          8,
+          5,
+          2,
+          0,
+          0
+        ]
+      },
+      "test_metrics": {
+        "num_samples": 48,
+        "class_names": [
+          "BONAFIDE",
+          "SYNTHETIC_AUDIO_T2A",
+          "SYNTHETIC_AUDIO_V2A",
+          "SYNTHETIC_VIDEO_T2V",
+          "SYNTHETIC_AV"
+        ],
+        "accuracy": 0.479167,
+        "balanced_accuracy": 0.544444,
+        "macro_precision": 0.393333,
+        "macro_recall": 0.544444,
+        "macro_f1": 0.44693,
+        "weighted_f1": 0.41091,
+        "roc_auc_ovr_macro": 0.828466,
+        "pr_auc_macro": 0.598931,
+        "confusion_matrix": [
+          [
+            3,
+            2,
+            0,
+            1,
+            0
+          ],
+          [
+            5,
+            10,
+            0,
+            1,
+            2
+          ],
+          [
+            2,
+            8,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            4,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            6
+          ]
+        ],
+        "per_class": {
+          "BONAFIDE": {
+            "support": 6,
+            "precision": 0.3,
+            "recall": 0.5,
+            "f1": 0.375,
+            "roc_auc_ovr": 0.84127,
+            "pr_auc_ovr": 0.385582
+          },
+          "SYNTHETIC_AUDIO_T2A": {
+            "support": 18,
+            "precision": 0.5,
+            "recall": 0.555556,
+            "f1": 0.526316,
+            "roc_auc_ovr": 0.72037,
+            "pr_auc_ovr": 0.635709
+          },
+          "SYNTHETIC_AUDIO_V2A": {
+            "support": 12,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "roc_auc_ovr": 0.675926,
+            "pr_auc_ovr": 0.364865
+          },
+          "SYNTHETIC_VIDEO_T2V": {
+            "support": 6,
+            "precision": 0.666667,
+            "recall": 0.666667,
+            "f1": 0.666667,
+            "roc_auc_ovr": 0.936508,
+            "pr_auc_ovr": 0.746759
+          },
+          "SYNTHETIC_AV": {
+            "support": 6,
+            "precision": 0.5,
+            "recall": 1.0,
+            "f1": 0.666667,
+            "roc_auc_ovr": 0.968254,
+            "pr_auc_ovr": 0.861742
+          }
+        }
+      },
+      "test_auxiliary_metrics": {
+        "visual": {
+          "num_samples": 48,
+          "positive_count": 12,
+          "negative_count": 36,
+          "threshold": 0.5,
+          "accuracy": 0.875,
+          "balanced_accuracy": 0.916667,
+          "precision": 0.666667,
+          "recall": 1.0,
+          "f1": 0.8,
+          "macro_precision": 0.833333,
+          "macro_recall": 0.916667,
+          "macro_f1": 0.854545,
+          "roc_auc": 1.0,
+          "pr_auc": 1.0,
+          "confusion_matrix": [
+            [
+              30,
+              6
+            ],
+            [
+              0,
+              12
+            ]
+          ]
+        },
+        "audio": {
+          "num_samples": 48,
+          "positive_count": 36,
+          "negative_count": 12,
+          "threshold": 0.5,
+          "accuracy": 0.8125,
+          "balanced_accuracy": 0.763889,
+          "precision": 0.885714,
+          "recall": 0.861111,
+          "f1": 0.873239,
+          "macro_precision": 0.750549,
+          "macro_recall": 0.763889,
+          "macro_f1": 0.75662,
+          "roc_auc": 0.824074,
+          "pr_auc": 0.937601,
+          "confusion_matrix": [
+            [
+              8,
+              4
+            ],
+            [
+              5,
+              31
+            ]
+          ]
+        }
+      },
+      "test_calibration": {
+        "n_bins": 10,
+        "num_samples": 48,
+        "ece": 0.186626,
+        "mce": 0.840447,
+        "brier_score": 0.640118,
+        "bin_centers": [
+          0.05,
+          0.15,
+          0.25,
+          0.35,
+          0.45,
+          0.55,
+          0.65,
+          0.75,
+          0.85,
+          0.95
+        ],
+        "bin_accuracies": [
+          null,
+          null,
+          0.5,
+          0.181818,
+          0.611111,
+          0.454545,
+          1.0,
+          0.5,
+          0.0,
+          null
+        ],
+        "bin_confidences": [
+          null,
+          null,
+          0.239352,
+          0.344127,
+          0.432925,
+          0.557247,
+          0.684206,
+          0.76324,
+          0.840447,
+          null
+        ],
+        "bin_counts": [
+          0,
+          0,
+          2,
+          11,
+          18,
+          11,
+          3,
+          2,
+          1,
+          0
+        ]
+      },
+      "mean_modality_weights": [
+        0.5,
+        0.5,
+        0.0
+      ]
+    },
+    "concat_fusion": {
+      "run_name": "suite_concat_fusion",
+      "fusion_type": "concat",
+      "best_epoch": 2,
+      "best_metric_value": 0.542616,
+      "checkpoint_path": "D:\\Projects\\deepshield-ai\\artifacts\\expanded\\checkpoints\\suite_concat_fusion_best.pt",
+      "history_csv_path": "D:\\Projects\\deepshield-ai\\artifacts\\expanded\\logs\\suite_concat_fusion_history.csv",
+      "val_metrics": {
+        "num_samples": 48,
+        "class_names": [
+          "BONAFIDE",
+          "SYNTHETIC_AUDIO_T2A",
+          "SYNTHETIC_AUDIO_V2A",
+          "SYNTHETIC_VIDEO_T2V",
+          "SYNTHETIC_AV"
+        ],
+        "accuracy": 0.5,
+        "balanced_accuracy": 0.583333,
+        "macro_precision": 0.652564,
+        "macro_recall": 0.583333,
+        "macro_f1": 0.542616,
+        "weighted_f1": 0.466527,
+        "roc_auc_ovr_macro": 0.875317,
+        "pr_auc_macro": 0.709399,
+        "confusion_matrix": [
+          [
+            3,
+            0,
+            3,
+            0,
+            0
+          ],
+          [
+            1,
+            3,
+            14,
+            0,
+            0
+          ],
+          [
+            2,
+            1,
+            9,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            3,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            6
+          ]
+        ],
+        "per_class": {
+          "BONAFIDE": {
+            "support": 6,
+            "precision": 0.5,
+            "recall": 0.5,
+            "f1": 0.5,
+            "roc_auc_ovr": 0.876984,
+            "pr_auc_ovr": 0.561064
+          },
+          "SYNTHETIC_AUDIO_T2A": {
+            "support": 18,
+            "precision": 0.75,
+            "recall": 0.166667,
+            "f1": 0.272727,
+            "roc_auc_ovr": 0.838889,
+            "pr_auc_ovr": 0.745043
+          },
+          "SYNTHETIC_AUDIO_V2A": {
+            "support": 12,
+            "precision": 0.346154,
+            "recall": 0.75,
+            "f1": 0.473684,
+            "roc_auc_ovr": 0.680556,
+            "pr_auc_ovr": 0.34803
+          },
+          "SYNTHETIC_VIDEO_T2V": {
+            "support": 6,
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1": 0.666667,
+            "roc_auc_ovr": 0.992063,
+            "pr_auc_ovr": 0.948413
+          },
+          "SYNTHETIC_AV": {
+            "support": 6,
+            "precision": 0.666667,
+            "recall": 1.0,
+            "f1": 0.8,
+            "roc_auc_ovr": 0.988095,
+            "pr_auc_ovr": 0.944444
+          }
+        }
+      },
+      "val_calibration": {
+        "n_bins": 10,
+        "num_samples": 48,
+        "ece": 0.10742,
+        "mce": 0.343151,
+        "brier_score": 0.595071,
+        "bin_centers": [
+          0.05,
+          0.15,
+          0.25,
+          0.35,
+          0.45,
+          0.55,
+          0.65,
+          0.75,
+          0.85,
+          0.95
+        ],
+        "bin_accuracies": [
+          null,
+          null,
+          0.5,
+          0.411765,
+          0.8,
+          0.714286,
+          null,
+          null,
+          null,
+          null
+        ],
+        "bin_confidences": [
+          null,
+          null,
+          0.29665,
+          0.353422,
+          0.456849,
+          0.564274,
+          null,
+          null,
+          null,
+          null
+        ],
+        "bin_counts": [
+          0,
+          0,
+          2,
+          34,
+          5,
+          7,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "test_metrics": {
+        "num_samples": 48,
+        "class_names": [
+          "BONAFIDE",
+          "SYNTHETIC_AUDIO_T2A",
+          "SYNTHETIC_AUDIO_V2A",
+          "SYNTHETIC_VIDEO_T2V",
+          "SYNTHETIC_AV"
+        ],
+        "accuracy": 0.541667,
+        "balanced_accuracy": 0.6,
+        "macro_precision": 0.547619,
+        "macro_recall": 0.6,
+        "macro_f1": 0.542352,
+        "weighted_f1": 0.532226,
+        "roc_auc_ovr_macro": 0.859286,
+        "pr_auc_macro": 0.664014,
+        "confusion_matrix": [
+          [
+            3,
+            1,
+            1,
+            1,
+            0
+          ],
+          [
+            3,
+            9,
+            2,
+            1,
+            3
+          ],
+          [
+            1,
+            4,
+            4,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            4,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            6
+          ]
+        ],
+        "per_class": {
+          "BONAFIDE": {
+            "support": 6,
+            "precision": 0.428571,
+            "recall": 0.5,
+            "f1": 0.461538,
+            "roc_auc_ovr": 0.84127,
+            "pr_auc_ovr": 0.411477
+          },
+          "SYNTHETIC_AUDIO_T2A": {
+            "support": 18,
+            "precision": 0.642857,
+            "recall": 0.5,
+            "f1": 0.5625,
+            "roc_auc_ovr": 0.748148,
+            "pr_auc_ovr": 0.683802
+          },
+          "SYNTHETIC_AUDIO_V2A": {
+            "support": 12,
+            "precision": 0.571429,
+            "recall": 0.333333,
+            "f1": 0.421053,
+            "roc_auc_ovr": 0.810185,
+            "pr_auc_ovr": 0.616458
+          },
+          "SYNTHETIC_VIDEO_T2V": {
+            "support": 6,
+            "precision": 0.666667,
+            "recall": 0.666667,
+            "f1": 0.666667,
+            "roc_auc_ovr": 0.916667,
+            "pr_auc_ovr": 0.725
+          },
+          "SYNTHETIC_AV": {
+            "support": 6,
+            "precision": 0.428571,
+            "recall": 1.0,
+            "f1": 0.6,
+            "roc_auc_ovr": 0.980159,
+            "pr_auc_ovr": 0.883333
+          }
+        }
+      },
+      "test_auxiliary_metrics": {
+        "visual": {
+          "num_samples": 48,
+          "positive_count": 12,
+          "negative_count": 36,
+          "threshold": 0.5,
+          "accuracy": 0.875,
+          "balanced_accuracy": 0.916667,
+          "precision": 0.666667,
+          "recall": 1.0,
+          "f1": 0.8,
+          "macro_precision": 0.833333,
+          "macro_recall": 0.916667,
+          "macro_f1": 0.854545,
+          "roc_auc": 1.0,
+          "pr_auc": 1.0,
+          "confusion_matrix": [
+            [
+              30,
+              6
+            ],
+            [
+              0,
+              12
+            ]
+          ]
+        },
+        "audio": {
+          "num_samples": 48,
+          "positive_count": 36,
+          "negative_count": 12,
+          "threshold": 0.5,
+          "accuracy": 0.8125,
+          "balanced_accuracy": 0.763889,
+          "precision": 0.885714,
+          "recall": 0.861111,
+          "f1": 0.873239,
+          "macro_precision": 0.750549,
+          "macro_recall": 0.763889,
+          "macro_f1": 0.75662,
+          "roc_auc": 0.824074,
+          "pr_auc": 0.937601,
+          "confusion_matrix": [
+            [
+              8,
+              4
+            ],
+            [
+              5,
+              31
+            ]
+          ]
+        }
+      },
+      "test_calibration": {
+        "n_bins": 10,
+        "num_samples": 48,
+        "ece": 0.160084,
+        "mce": 0.39904,
+        "brier_score": 0.625735,
+        "bin_centers": [
+          0.05,
+          0.15,
+          0.25,
+          0.35,
+          0.45,
+          0.55,
+          0.65,
+          0.75,
+          0.85,
+          0.95
+        ],
+        "bin_accuracies": [
+          null,
+          null,
+          0.0,
+          0.551724,
+          0.555556,
+          0.5,
+          1.0,
+          null,
+          null,
+          null
+        ],
+        "bin_confidences": [
+          null,
+          null,
+          0.298471,
+          0.351826,
+          0.460267,
+          0.541488,
+          0.60096,
+          null,
+          null,
+          null
+        ],
+        "bin_counts": [
+          0,
+          0,
+          1,
+          29,
+          9,
+          8,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      "mean_modality_weights": [
+        0.3333,
+        0.3333,
+        0.3333
+      ]
+    },
+    "ragmf_no_sync": {
+      "run_name": "suite_ragmf_no_sync",
+      "fusion_type": "ragmf",
+      "best_epoch": 3,
+      "best_metric_value": 0.497302,
+      "checkpoint_path": "D:\\Projects\\deepshield-ai\\artifacts\\expanded\\checkpoints\\suite_ragmf_no_sync_best.pt",
+      "history_csv_path": "D:\\Projects\\deepshield-ai\\artifacts\\expanded\\logs\\suite_ragmf_no_sync_history.csv",
+      "val_metrics": {
+        "num_samples": 48,
+        "class_names": [
+          "BONAFIDE",
+          "SYNTHETIC_AUDIO_T2A",
+          "SYNTHETIC_AUDIO_V2A",
+          "SYNTHETIC_VIDEO_T2V",
+          "SYNTHETIC_AV"
+        ],
+        "accuracy": 0.520833,
+        "balanced_accuracy": 0.527778,
+        "macro_precision": 0.604928,
+        "macro_recall": 0.527778,
+        "macro_f1": 0.497302,
+        "weighted_f1": 0.500099,
+        "roc_auc_ovr_macro": 0.87168,
+        "pr_auc_macro": 0.677738,
+        "confusion_matrix": [
+          [
+            1,
+            2,
+            3,
+            0,
+            0
+          ],
+          [
+            0,
+            7,
+            11,
+            0,
+            0
+          ],
+          [
+            2,
+            1,
+            9,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            2,
+            4
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            6
+          ]
+        ],
+        "per_class": {
+          "BONAFIDE": {
+            "support": 6,
+            "precision": 0.333333,
+            "recall": 0.166667,
+            "f1": 0.222222,
+            "roc_auc_ovr": 0.888889,
+            "pr_auc_ovr": 0.470238
+          },
+          "SYNTHETIC_AUDIO_T2A": {
+            "support": 18,
+            "precision": 0.7,
+            "recall": 0.388889,
+            "f1": 0.5,
+            "roc_auc_ovr": 0.811111,
+            "pr_auc_ovr": 0.692488
+          },
+          "SYNTHETIC_AUDIO_V2A": {
+            "support": 12,
+            "precision": 0.391304,
+            "recall": 0.75,
+            "f1": 0.514286,
+            "roc_auc_ovr": 0.678241,
+            "pr_auc_ovr": 0.346997
+          },
+          "SYNTHETIC_VIDEO_T2V": {
+            "support": 6,
+            "precision": 1.0,
+            "recall": 0.333333,
+            "f1": 0.5,
+            "roc_auc_ovr": 0.992063,
+            "pr_auc_ovr": 0.948413
+          },
+          "SYNTHETIC_AV": {
+            "support": 6,
+            "precision": 0.6,
+            "recall": 1.0,
+            "f1": 0.75,
+            "roc_auc_ovr": 0.988095,
+            "pr_auc_ovr": 0.930556
+          }
+        }
+      },
+      "val_calibration": {
+        "n_bins": 10,
+        "num_samples": 48,
+        "ece": 0.083088,
+        "mce": 0.375886,
+        "brier_score": 0.567352,
+        "bin_centers": [
+          0.05,
+          0.15,
+          0.25,
+          0.35,
+          0.45,
+          0.55,
+          0.65,
+          0.75,
+          0.85,
+          0.95
+        ],
+        "bin_accuracies": [
+          null,
+          null,
+          null,
+          0.444444,
+          0.482759,
+          0.5,
+          1.0,
+          null,
+          null,
+          null
+        ],
+        "bin_confidences": [
+          null,
+          null,
+          null,
+          0.357068,
+          0.436021,
+          0.557148,
+          0.624114,
+          null,
+          null,
+          null
+        ],
+        "bin_counts": [
+          0,
+          0,
+          0,
+          9,
+          29,
+          6,
+          4,
+          0,
+          0,
+          0
+        ]
+      },
+      "test_metrics": {
+        "num_samples": 48,
+        "class_names": [
+          "BONAFIDE",
+          "SYNTHETIC_AUDIO_T2A",
+          "SYNTHETIC_AUDIO_V2A",
+          "SYNTHETIC_VIDEO_T2V",
+          "SYNTHETIC_AV"
+        ],
+        "accuracy": 0.604167,
+        "balanced_accuracy": 0.616667,
+        "macro_precision": 0.585621,
+        "macro_recall": 0.616667,
+        "macro_f1": 0.579048,
+        "weighted_f1": 0.592857,
+        "roc_auc_ovr_macro": 0.853386,
+        "pr_auc_macro": 0.63,
+        "confusion_matrix": [
+          [
+            2,
+            1,
+            2,
+            1,
+            0
+          ],
+          [
+            1,
+            12,
+            2,
+            1,
+            2
+          ],
+          [
+            1,
+            4,
+            5,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            4,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            6
+          ]
+        ],
+        "per_class": {
+          "BONAFIDE": {
+            "support": 6,
+            "precision": 0.5,
+            "recall": 0.333333,
+            "f1": 0.4,
+            "roc_auc_ovr": 0.829365,
+            "pr_auc_ovr": 0.437814
+          },
+          "SYNTHETIC_AUDIO_T2A": {
+            "support": 18,
+            "precision": 0.705882,
+            "recall": 0.666667,
+            "f1": 0.685714,
+            "roc_auc_ovr": 0.781481,
+            "pr_auc_ovr": 0.676865
+          },
+          "SYNTHETIC_AUDIO_V2A": {
+            "support": 12,
+            "precision": 0.555556,
+            "recall": 0.416667,
+            "f1": 0.47619,
+            "roc_auc_ovr": 0.759259,
+            "pr_auc_ovr": 0.54819
+          },
+          "SYNTHETIC_VIDEO_T2V": {
+            "support": 6,
+            "precision": 0.666667,
+            "recall": 0.666667,
+            "f1": 0.666667,
+            "roc_auc_ovr": 0.924603,
+            "pr_auc_ovr": 0.665305
+          },
+          "SYNTHETIC_AV": {
+            "support": 6,
+            "precision": 0.5,
+            "recall": 1.0,
+            "f1": 0.666667,
+            "roc_auc_ovr": 0.972222,
+            "pr_auc_ovr": 0.821825
+          }
+        }
+      },
+      "test_auxiliary_metrics": {
+        "visual": {
+          "num_samples": 48,
+          "positive_count": 12,
+          "negative_count": 36,
+          "threshold": 0.5,
+          "accuracy": 0.875,
+          "balanced_accuracy": 0.916667,
+          "precision": 0.666667,
+          "recall": 1.0,
+          "f1": 0.8,
+          "macro_precision": 0.833333,
+          "macro_recall": 0.916667,
+          "macro_f1": 0.854545,
+          "roc_auc": 1.0,
+          "pr_auc": 1.0,
+          "confusion_matrix": [
+            [
+              30,
+              6
+            ],
+            [
+              0,
+              12
+            ]
+          ]
+        },
+        "audio": {
+          "num_samples": 48,
+          "positive_count": 36,
+          "negative_count": 12,
+          "threshold": 0.5,
+          "accuracy": 0.8125,
+          "balanced_accuracy": 0.763889,
+          "precision": 0.885714,
+          "recall": 0.861111,
+          "f1": 0.873239,
+          "macro_precision": 0.750549,
+          "macro_recall": 0.763889,
+          "macro_f1": 0.75662,
+          "roc_auc": 0.824074,
+          "pr_auc": 0.937601,
+          "confusion_matrix": [
+            [
+              8,
+              4
+            ],
+            [
+              5,
+              31
+            ]
+          ]
+        }
+      },
+      "test_calibration": {
+        "n_bins": 10,
+        "num_samples": 48,
+        "ece": 0.16333,
+        "mce": 0.370442,
+        "brier_score": 0.590203,
+        "bin_centers": [
+          0.05,
+          0.15,
+          0.25,
+          0.35,
+          0.45,
+          0.55,
+          0.65,
+          0.75,
+          0.85,
+          0.95
+        ],
+        "bin_accuracies": [
+          null,
+          null,
+          null,
+          0.7,
+          0.565217,
+          0.5,
+          1.0,
+          null,
+          null,
+          null
+        ],
+        "bin_confidences": [
+          null,
+          null,
+          null,
+          0.364959,
+          0.440713,
+          0.542875,
+          0.629558,
+          null,
+          null,
+          null
+        ],
+        "bin_counts": [
+          0,
+          0,
+          0,
+          10,
+          23,
+          12,
+          3,
+          0,
+          0,
+          0
+        ]
+      },
+      "mean_modality_weights": [
+        0.4382,
+        0.5618,
+        0.0
+      ]
+    },
+    "ragmf_no_quality_gating": {
+      "run_name": "suite_ragmf_no_quality_gating",
+      "fusion_type": "ragmf",
+      "best_epoch": 2,
+      "best_metric_value": 0.584786,
+      "checkpoint_path": "D:\\Projects\\deepshield-ai\\artifacts\\expanded\\checkpoints\\suite_ragmf_no_quality_gating_best.pt",
+      "history_csv_path": "D:\\Projects\\deepshield-ai\\artifacts\\expanded\\logs\\suite_ragmf_no_quality_gating_history.csv",
+      "val_metrics": {
+        "num_samples": 48,
+        "class_names": [
+          "BONAFIDE",
+          "SYNTHETIC_AUDIO_T2A",
+          "SYNTHETIC_AUDIO_V2A",
+          "SYNTHETIC_VIDEO_T2V",
+          "SYNTHETIC_AV"
+        ],
+        "accuracy": 0.541667,
+        "balanced_accuracy": 0.605556,
+        "macro_precision": 0.668667,
+        "macro_recall": 0.605556,
+        "macro_f1": 0.584786,
+        "weighted_f1": 0.530469,
+        "roc_auc_ovr_macro": 0.872183,
+        "pr_auc_macro": 0.680483,
+        "confusion_matrix": [
+          [
+            2,
+            0,
+            4,
+            0,
+            0
+          ],
+          [
+            1,
+            5,
+            12,
+            0,
+            0
+          ],
+          [
+            2,
+            1,
+            9,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            4,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            6
+          ]
+        ],
+        "per_class": {
+          "BONAFIDE": {
+            "support": 6,
+            "precision": 0.4,
+            "recall": 0.333333,
+            "f1": 0.363636,
+            "roc_auc_ovr": 0.861111,
+            "pr_auc_ovr": 0.430223
+          },
+          "SYNTHETIC_AUDIO_T2A": {
+            "support": 18,
+            "precision": 0.833333,
+            "recall": 0.277778,
+            "f1": 0.416667,
+            "roc_auc_ovr": 0.859259,
+            "pr_auc_ovr": 0.798459
+          },
+          "SYNTHETIC_AUDIO_V2A": {
+            "support": 12,
+            "precision": 0.36,
+            "recall": 0.75,
+            "f1": 0.486486,
+            "roc_auc_ovr": 0.664352,
+            "pr_auc_ovr": 0.3281
+          },
+          "SYNTHETIC_VIDEO_T2V": {
+            "support": 6,
+            "precision": 1.0,
+            "recall": 0.666667,
+            "f1": 0.8,
+            "roc_auc_ovr": 0.992063,
+            "pr_auc_ovr": 0.948413
+          },
+          "SYNTHETIC_AV": {
+            "support": 6,
+            "precision": 0.75,
+            "recall": 1.0,
+            "f1": 0.857143,
+            "roc_auc_ovr": 0.984127,
+            "pr_auc_ovr": 0.897222
+          }
+        }
+      },
+      "val_calibration": {
+        "n_bins": 10,
+        "num_samples": 48,
+        "ece": 0.168327,
+        "mce": 0.20359,
+        "brier_score": 0.611318,
+        "bin_centers": [
+          0.05,
+          0.15,
+          0.25,
+          0.35,
+          0.45,
+          0.55,
+          0.65,
+          0.75,
+          0.85,
+          0.95
+        ],
+        "bin_accuracies": [
+          null,
+          null,
+          0.5,
+          0.542857,
+          0.545455,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "bin_confidences": [
+          null,
+          null,
+          0.29641,
+          0.363347,
+          0.419122,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "bin_counts": [
+          0,
+          0,
+          2,
+          35,
+          11,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "test_metrics": {
+        "num_samples": 48,
+        "class_names": [
+          "BONAFIDE",
+          "SYNTHETIC_AUDIO_T2A",
+          "SYNTHETIC_AUDIO_V2A",
+          "SYNTHETIC_VIDEO_T2V",
+          "SYNTHETIC_AV"
+        ],
+        "accuracy": 0.583333,
+        "balanced_accuracy": 0.616667,
+        "macro_precision": 0.590303,
+        "macro_recall": 0.616667,
+        "macro_f1": 0.574508,
+        "weighted_f1": 0.579055,
+        "roc_auc_ovr_macro": 0.841971,
+        "pr_auc_macro": 0.634821,
+        "confusion_matrix": [
+          [
+            2,
+            0,
+            3,
+            1,
+            0
+          ],
+          [
+            1,
+            9,
+            5,
+            1,
+            2
+          ],
+          [
+            1,
+            2,
+            7,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            4,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            6
+          ]
+        ],
+        "per_class": {
+          "BONAFIDE": {
+            "support": 6,
+            "precision": 0.5,
+            "recall": 0.333333,
+            "f1": 0.4,
+            "roc_auc_ovr": 0.825397,
+            "pr_auc_ovr": 0.432353
+          },
+          "SYNTHETIC_AUDIO_T2A": {
+            "support": 18,
+            "precision": 0.818182,
+            "recall": 0.5,
+            "f1": 0.62069,
+            "roc_auc_ovr": 0.742593,
+            "pr_auc_ovr": 0.696845
+          },
+          "SYNTHETIC_AUDIO_V2A": {
+            "support": 12,
+            "precision": 0.466667,
+            "recall": 0.583333,
+            "f1": 0.518519,
+            "roc_auc_ovr": 0.756944,
+            "pr_auc_ovr": 0.581416
+          },
+          "SYNTHETIC_VIDEO_T2V": {
+            "support": 6,
+            "precision": 0.666667,
+            "recall": 0.666667,
+            "f1": 0.666667,
+            "roc_auc_ovr": 0.916667,
+            "pr_auc_ovr": 0.652778
+          },
+          "SYNTHETIC_AV": {
+            "support": 6,
+            "precision": 0.5,
+            "recall": 1.0,
+            "f1": 0.666667,
+            "roc_auc_ovr": 0.968254,
+            "pr_auc_ovr": 0.810714
+          }
+        }
+      },
+      "test_auxiliary_metrics": {
+        "visual": {
+          "num_samples": 48,
+          "positive_count": 12,
+          "negative_count": 36,
+          "threshold": 0.5,
+          "accuracy": 0.875,
+          "balanced_accuracy": 0.916667,
+          "precision": 0.666667,
+          "recall": 1.0,
+          "f1": 0.8,
+          "macro_precision": 0.833333,
+          "macro_recall": 0.916667,
+          "macro_f1": 0.854545,
+          "roc_auc": 1.0,
+          "pr_auc": 1.0,
+          "confusion_matrix": [
+            [
+              30,
+              6
+            ],
+            [
+              0,
+              12
+            ]
+          ]
+        },
+        "audio": {
+          "num_samples": 48,
+          "positive_count": 36,
+          "negative_count": 12,
+          "threshold": 0.5,
+          "accuracy": 0.8125,
+          "balanced_accuracy": 0.763889,
+          "precision": 0.885714,
+          "recall": 0.861111,
+          "f1": 0.873239,
+          "macro_precision": 0.750549,
+          "macro_recall": 0.763889,
+          "macro_f1": 0.75662,
+          "roc_auc": 0.824074,
+          "pr_auc": 0.937601,
+          "confusion_matrix": [
+            [
+              8,
+              4
+            ],
+            [
+              5,
+              31
+            ]
+          ]
+        }
+      },
+      "test_calibration": {
+        "n_bins": 10,
+        "num_samples": 48,
+        "ece": 0.210295,
+        "mce": 0.480115,
+        "brier_score": 0.63487,
+        "bin_centers": [
+          0.05,
+          0.15,
+          0.25,
+          0.35,
+          0.45,
+          0.55,
+          0.65,
+          0.75,
+          0.85,
+          0.95
+        ],
+        "bin_accuracies": [
+          null,
+          null,
+          0.5,
+          0.6,
+          0.5,
+          1.0,
+          null,
+          null,
+          null,
+          null
+        ],
+        "bin_confidences": [
+          null,
+          null,
+          0.28759,
+          0.365879,
+          0.42873,
+          0.519885,
+          null,
+          null,
+          null,
+          null
+        ],
+        "bin_counts": [
+          0,
+          0,
+          4,
+          35,
+          8,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "mean_modality_weights": [
+        0.3427,
+        0.4967,
+        0.1605
+      ]
+    },
+    "ragmf_full": {
+      "run_name": "suite_ragmf_full",
+      "fusion_type": "ragmf",
+      "best_epoch": 3,
+      "best_metric_value": 0.517892,
+      "checkpoint_path": "D:\\Projects\\deepshield-ai\\artifacts\\expanded\\checkpoints\\suite_ragmf_full_best.pt",
+      "history_csv_path": "D:\\Projects\\deepshield-ai\\artifacts\\expanded\\logs\\suite_ragmf_full_history.csv",
+      "val_metrics": {
+        "num_samples": 48,
+        "class_names": [
+          "BONAFIDE",
+          "SYNTHETIC_AUDIO_T2A",
+          "SYNTHETIC_AUDIO_V2A",
+          "SYNTHETIC_VIDEO_T2V",
+          "SYNTHETIC_AV"
+        ],
+        "accuracy": 0.520833,
+        "balanced_accuracy": 0.55,
+        "macro_precision": 0.628261,
+        "macro_recall": 0.55,
+        "macro_f1": 0.517892,
+        "weighted_f1": 0.503353,
+        "roc_auc_ovr_macro": 0.874788,
+        "pr_auc_macro": 0.684414,
+        "confusion_matrix": [
+          [
+            2,
+            1,
+            3,
+            0,
+            0
+          ],
+          [
+            1,
+            6,
+            11,
+            0,
+            0
+          ],
+          [
+            2,
+            1,
+            9,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            2,
+            4
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            6
+          ]
+        ],
+        "per_class": {
+          "BONAFIDE": {
+            "support": 6,
+            "precision": 0.4,
+            "recall": 0.333333,
+            "f1": 0.363636,
+            "roc_auc_ovr": 0.892857,
+            "pr_auc_ovr": 0.49504
+          },
+          "SYNTHETIC_AUDIO_T2A": {
+            "support": 18,
+            "precision": 0.75,
+            "recall": 0.333333,
+            "f1": 0.461538,
+            "roc_auc_ovr": 0.801852,
+            "pr_auc_ovr": 0.669396
+          },
+          "SYNTHETIC_AUDIO_V2A": {
+            "support": 12,
+            "precision": 0.391304,
+            "recall": 0.75,
+            "f1": 0.514286,
+            "roc_auc_ovr": 0.699074,
+            "pr_auc_ovr": 0.378666
+          },
+          "SYNTHETIC_VIDEO_T2V": {
+            "support": 6,
+            "precision": 1.0,
+            "recall": 0.333333,
+            "f1": 0.5,
+            "roc_auc_ovr": 0.992063,
+            "pr_auc_ovr": 0.948413
+          },
+          "SYNTHETIC_AV": {
+            "support": 6,
+            "precision": 0.6,
+            "recall": 1.0,
+            "f1": 0.75,
+            "roc_auc_ovr": 0.988095,
+            "pr_auc_ovr": 0.930556
+          }
+        }
+      },
+      "val_calibration": {
+        "n_bins": 10,
+        "num_samples": 48,
+        "ece": 0.075273,
+        "mce": 0.178934,
+        "brier_score": 0.565823,
+        "bin_centers": [
+          0.05,
+          0.15,
+          0.25,
+          0.35,
+          0.45,
+          0.55,
+          0.65,
+          0.75,
+          0.85,
+          0.95
+        ],
+        "bin_accuracies": [
+          null,
+          null,
+          null,
+          0.538462,
+          0.44,
+          0.6,
+          0.8,
+          null,
+          null,
+          null
+        ],
+        "bin_confidences": [
+          null,
+          null,
+          null,
+          0.372241,
+          0.428316,
+          0.546903,
+          0.621066,
+          null,
+          null,
+          null
+        ],
+        "bin_counts": [
+          0,
+          0,
+          0,
+          13,
+          25,
+          5,
+          5,
+          0,
+          0,
+          0
+        ]
+      },
+      "test_metrics": {
+        "num_samples": 48,
+        "class_names": [
+          "BONAFIDE",
+          "SYNTHETIC_AUDIO_T2A",
+          "SYNTHETIC_AUDIO_V2A",
+          "SYNTHETIC_VIDEO_T2V",
+          "SYNTHETIC_AV"
+        ],
+        "accuracy": 0.604167,
+        "balanced_accuracy": 0.616667,
+        "macro_precision": 0.585621,
+        "macro_recall": 0.616667,
+        "macro_f1": 0.579048,
+        "weighted_f1": 0.592857,
+        "roc_auc_ovr_macro": 0.857209,
+        "pr_auc_macro": 0.642136,
+        "confusion_matrix": [
+          [
+            2,
+            1,
+            2,
+            1,
+            0
+          ],
+          [
+            1,
+            12,
+            2,
+            1,
+            2
+          ],
+          [
+            1,
+            4,
+            5,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            4,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            6
+          ]
+        ],
+        "per_class": {
+          "BONAFIDE": {
+            "support": 6,
+            "precision": 0.5,
+            "recall": 0.333333,
+            "f1": 0.4,
+            "roc_auc_ovr": 0.84127,
+            "pr_auc_ovr": 0.444007
+          },
+          "SYNTHETIC_AUDIO_T2A": {
+            "support": 18,
+            "precision": 0.705882,
+            "recall": 0.666667,
+            "f1": 0.685714,
+            "roc_auc_ovr": 0.768519,
+            "pr_auc_ovr": 0.689658
+          },
+          "SYNTHETIC_AUDIO_V2A": {
+            "support": 12,
+            "precision": 0.555556,
+            "recall": 0.416667,
+            "f1": 0.47619,
+            "roc_auc_ovr": 0.775463,
+            "pr_auc_ovr": 0.575995
+          },
+          "SYNTHETIC_VIDEO_T2V": {
+            "support": 6,
+            "precision": 0.666667,
+            "recall": 0.666667,
+            "f1": 0.666667,
+            "roc_auc_ovr": 0.924603,
+            "pr_auc_ovr": 0.665305
+          },
+          "SYNTHETIC_AV": {
+            "support": 6,
+            "precision": 0.5,
+            "recall": 1.0,
+            "f1": 0.666667,
+            "roc_auc_ovr": 0.97619,
+            "pr_auc_ovr": 0.835714
+          }
+        }
+      },
+      "test_auxiliary_metrics": {
+        "visual": {
+          "num_samples": 48,
+          "positive_count": 12,
+          "negative_count": 36,
+          "threshold": 0.5,
+          "accuracy": 0.875,
+          "balanced_accuracy": 0.916667,
+          "precision": 0.666667,
+          "recall": 1.0,
+          "f1": 0.8,
+          "macro_precision": 0.833333,
+          "macro_recall": 0.916667,
+          "macro_f1": 0.854545,
+          "roc_auc": 1.0,
+          "pr_auc": 1.0,
+          "confusion_matrix": [
+            [
+              30,
+              6
+            ],
+            [
+              0,
+              12
+            ]
+          ]
+        },
+        "audio": {
+          "num_samples": 48,
+          "positive_count": 36,
+          "negative_count": 12,
+          "threshold": 0.5,
+          "accuracy": 0.8125,
+          "balanced_accuracy": 0.763889,
+          "precision": 0.885714,
+          "recall": 0.861111,
+          "f1": 0.873239,
+          "macro_precision": 0.750549,
+          "macro_recall": 0.763889,
+          "macro_f1": 0.75662,
+          "roc_auc": 0.824074,
+          "pr_auc": 0.937601,
+          "confusion_matrix": [
+            [
+              8,
+              4
+            ],
+            [
+              5,
+              31
+            ]
+          ]
+        }
+      },
+      "test_calibration": {
+        "n_bins": 10,
+        "num_samples": 48,
+        "ece": 0.193684,
+        "mce": 0.377396,
+        "brier_score": 0.593264,
+        "bin_centers": [
+          0.05,
+          0.15,
+          0.25,
+          0.35,
+          0.45,
+          0.55,
+          0.65,
+          0.75,
+          0.85,
+          0.95
+        ],
+        "bin_accuracies": [
+          null,
+          null,
+          null,
+          0.615385,
+          0.608696,
+          0.444444,
+          1.0,
+          null,
+          null,
+          null
+        ],
+        "bin_confidences": [
+          null,
+          null,
+          null,
+          0.364389,
+          0.439066,
+          0.555581,
+          0.622604,
+          null,
+          null,
+          null
+        ],
+        "bin_counts": [
+          0,
+          0,
+          0,
+          13,
+          23,
+          9,
+          3,
+          0,
+          0,
+          0
+        ]
+      },
+      "mean_modality_weights": [
+        0.3856,
+        0.4846,
+        0.1298
+      ]
+    }
+  }
+}

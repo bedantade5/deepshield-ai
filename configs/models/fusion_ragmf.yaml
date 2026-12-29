@@ -1,0 +1,14 @@
+# Proposed Reliability-Aware Gated Multimodal Fusion (RAGMF) Configuration
+fusion_type: ragmf
+num_classes: 5
+fusion_dim: 256
+hidden_dim: 256
+quality_dim: 8
+dropout: 0.3
+use_visual_branch: true
+use_audio_branch: true
+use_sync_branch: true
+use_quality_gating: true
+aux_loss_weight: 0.3
+freeze_unimodal_encoders: false
+freeze_sync_encoder: false

@@ -1,0 +1,10 @@
+-r base.txt
+
+# Web dashboard, FastAPI backend & inference app
+fastapi>=0.111
+uvicorn>=0.30
+python-multipart>=0.0.9
+streamlit>=1.32
+plotly>=5.20
+pillow>=10.0
+opencv-python>=4.9

@@ -1,0 +1,35 @@
+# Expanded-Subset Preprocessing Configuration (VCapAV 242-Source Balanced Runtime)
+# Produces its own separate processed fingerprint under data/processed/ while preserving 141cb62b6797.
+
+video:
+  target_fps: 1.5
+  max_frames_per_video: 12
+  frame_size: [112, 112]
+  resize_mode: letterbox
+  compute_motion_features: true
+
+audio:
+  sample_rate: 16000
+  mono: true
+  max_duration_sec: 10.0
+  n_mels: 80
+  n_fft: 1024
+  hop_length: 256
+  win_length: 1024
+  f_min: 20.0
+  f_max: 8000.0
+  normalize_audio: true
+  top_db: 80.0
+  backend: auto
+  ffmpeg_path: null
+
+synchronization:
+  window_sec: 1.0
+  stride_sec: 0.5
+  min_window_coverage: 0.5
+  max_windows: 18
+
+cache_dir: null
+cache_format: npz
+skip_existing: true
+num_workers: 4

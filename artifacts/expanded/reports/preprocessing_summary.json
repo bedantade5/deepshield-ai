@@ -1,0 +1,22 @@
+{
+  "cache_root": "D:\\Projects\\deepshield-ai\\data\\processed\\0627b6ad95d4",
+  "index_path": "D:\\Projects\\deepshield-ai\\data\\processed\\0627b6ad95d4\\index.csv",
+  "config_fingerprint": "0627b6ad95d4",
+  "requested_samples": 320,
+  "processed_new": 120,
+  "reused_cached": 200,
+  "invalid_samples": 0,
+  "missing_audio_samples": 0,
+  "split_counts": {
+    "test": 48,
+    "train": 224,
+    "val": 48
+  },
+  "remote_cache_stats": {
+    "cache_dir": "D:\\Projects\\deepshield-ai\\data\\cache\\vcapav",
+    "cached_files": 458,
+    "total_bytes": 1520139206,
+    "max_bytes": 5368709120,
+    "max_files": null
+  }
+}

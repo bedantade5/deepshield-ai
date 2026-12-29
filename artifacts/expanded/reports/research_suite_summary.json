@@ -1,0 +1,243 @@
+{
+  "ablation_table": [
+    {
+      "experiment": "visual_only",
+      "eval_scope": "binary_visual",
+      "accuracy": 0.875,
+      "balanced_accuracy": 0.916667,
+      "macro_precision": 0.833333,
+      "macro_recall": 0.916667,
+      "macro_f1": 0.854545,
+      "roc_auc": 1.0,
+      "pr_auc": 1.0,
+      "ece": null,
+      "brier_score": null,
+      "checkpoint_path": "D:\\Projects\\deepshield-ai\\artifacts\\expanded\\checkpoints\\suite_visual_only_best.pt"
+    },
+    {
+      "experiment": "audio_only",
+      "eval_scope": "binary_audio",
+      "accuracy": 0.8125,
+      "balanced_accuracy": 0.763889,
+      "macro_precision": 0.750549,
+      "macro_recall": 0.763889,
+      "macro_f1": 0.75662,
+      "roc_auc": 0.824074,
+      "pr_auc": 0.937601,
+      "ece": null,
+      "brier_score": null,
+      "checkpoint_path": "D:\\Projects\\deepshield-ai\\artifacts\\expanded\\checkpoints\\suite_audio_only_best.pt"
+    },
+    {
+      "experiment": "late_fusion",
+      "eval_scope": "5class_multimodal",
+      "accuracy": 0.479167,
+      "balanced_accuracy": 0.544444,
+      "macro_precision": 0.393333,
+      "macro_recall": 0.544444,
+      "macro_f1": 0.44693,
+      "roc_auc": 0.828466,
+      "pr_auc": 0.598931,
+      "ece": 0.186626,
+      "brier_score": 0.640118,
+      "mean_modality_weights": [
+        0.5,
+        0.5,
+        0.0
+      ],
+      "checkpoint_path": "D:\\Projects\\deepshield-ai\\artifacts\\expanded\\checkpoints\\suite_late_fusion_best.pt"
+    },
+    {
+      "experiment": "concat_fusion",
+      "eval_scope": "5class_multimodal",
+      "accuracy": 0.541667,
+      "balanced_accuracy": 0.6,
+      "macro_precision": 0.547619,
+      "macro_recall": 0.6,
+      "macro_f1": 0.542352,
+      "roc_auc": 0.859286,
+      "pr_auc": 0.664014,
+      "ece": 0.160084,
+      "brier_score": 0.625735,
+      "mean_modality_weights": [
+        0.3333,
+        0.3333,
+        0.3333
+      ],
+      "checkpoint_path": "D:\\Projects\\deepshield-ai\\artifacts\\expanded\\checkpoints\\suite_concat_fusion_best.pt"
+    },
+    {
+      "experiment": "ragmf_no_sync",
+      "eval_scope": "5class_multimodal",
+      "accuracy": 0.604167,
+      "balanced_accuracy": 0.616667,
+      "macro_precision": 0.585621,
+      "macro_recall": 0.616667,
+      "macro_f1": 0.579048,
+      "roc_auc": 0.853386,
+      "pr_auc": 0.63,
+      "ece": 0.16333,
+      "brier_score": 0.590203,
+      "mean_modality_weights": [
+        0.4382,
+        0.5618,
+        0.0
+      ],
+      "checkpoint_path": "D:\\Projects\\deepshield-ai\\artifacts\\expanded\\checkpoints\\suite_ragmf_no_sync_best.pt"
+    },
+    {
+      "experiment": "ragmf_no_quality_gating",
+      "eval_scope": "5class_multimodal",
+      "accuracy": 0.583333,
+      "balanced_accuracy": 0.616667,
+      "macro_precision": 0.590303,
+      "macro_recall": 0.616667,
+      "macro_f1": 0.574508,
+      "roc_auc": 0.841971,
+      "pr_auc": 0.634821,
+      "ece": 0.210295,
+      "brier_score": 0.63487,
+      "mean_modality_weights": [
+        0.3427,
+        0.4967,
+        0.1605
+      ],
+      "checkpoint_path": "D:\\Projects\\deepshield-ai\\artifacts\\expanded\\checkpoints\\suite_ragmf_no_quality_gating_best.pt"
+    },
+    {
+      "experiment": "ragmf_full",
+      "eval_scope": "5class_multimodal",
+      "accuracy": 0.604167,
+      "balanced_accuracy": 0.616667,
+      "macro_precision": 0.585621,
+      "macro_recall": 0.616667,
+      "macro_f1": 0.579048,
+      "roc_auc": 0.857209,
+      "pr_auc": 0.642136,
+      "ece": 0.193684,
+      "brier_score": 0.593264,
+      "mean_modality_weights": [
+        0.3856,
+        0.4846,
+        0.1298
+      ],
+      "checkpoint_path": "D:\\Projects\\deepshield-ai\\artifacts\\expanded\\checkpoints\\suite_ragmf_full_best.pt"
+    }
+  ],
+  "robustness_conditions": 26,
+  "generalization": {
+    "eligible": true,
+    "holdout_generator": "audioldm1",
+    "train_generators": [
+      "audiocraft",
+      "audioldm2",
+      "kling_t2v",
+      "v2a_mapper",
+      "v2a_mlp",
+      "v2a_mlp_kling"
+    ],
+    "test_synthetic_count": 6,
+    "test_bonafide_count": 6,
+    "scope_note": "Within-VCapAV generator-holdout generalization only (not external-dataset generalization).",
+    "test_metrics": {
+      "num_samples": 12,
+      "class_names": [
+        "BONAFIDE",
+        "SYNTHETIC_AUDIO_T2A",
+        "SYNTHETIC_AUDIO_V2A",
+        "SYNTHETIC_VIDEO_T2V",
+        "SYNTHETIC_AV"
+      ],
+      "accuracy": 0.333333,
+      "balanced_accuracy": 0.333333,
+      "macro_precision": 0.1,
+      "macro_recall": 0.133333,
+      "macro_f1": 0.114286,
+      "weighted_f1": 0.285714,
+      "roc_auc_ovr_macro": 0.583333,
+      "pr_auc_macro": 0.644529,
+      "confusion_matrix": [
+        [
+          0,
+          4,
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          4,
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "per_class": {
+        "BONAFIDE": {
+          "support": 6,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "roc_auc_ovr": 0.583333,
+          "pr_auc_ovr": 0.619444
+        },
+        "SYNTHETIC_AUDIO_T2A": {
+          "support": 6,
+          "precision": 0.5,
+          "recall": 0.666667,
+          "f1": 0.571429,
+          "roc_auc_ovr": 0.583333,
+          "pr_auc_ovr": 0.669613
+        },
+        "SYNTHETIC_AUDIO_V2A": {
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "roc_auc_ovr": null,
+          "pr_auc_ovr": null
+        },
+        "SYNTHETIC_VIDEO_T2V": {
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "roc_auc_ovr": null,
+          "pr_auc_ovr": null
+        },
+        "SYNTHETIC_AV": {
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "roc_auc_ovr": null,
+          "pr_auc_ovr": null
+        }
+      }
+    }
+  },
+  "error_analysis_total_errors": 19,
+  "reports_dir": "D:\\Projects\\deepshield-ai\\artifacts\\expanded\\reports",
+  "figures_dir": "D:\\Projects\\deepshield-ai\\artifacts\\expanded\\figures"
+}

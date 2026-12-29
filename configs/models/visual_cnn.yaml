@@ -1,0 +1,8 @@
+# Frame-level Visual CNN Baseline Configuration
+variant: frame_cnn
+backbone: xception
+pretrained: true
+embedding_dim: 512
+freeze_backbone: false
+dropout: 0.3
+frame_chunk_size: 16

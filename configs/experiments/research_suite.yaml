@@ -1,0 +1,9 @@
+# Research Experiment Suite Configuration
+seed: 42
+jpeg_qualities: [75, 50, 25]
+resolution_scales: [0.75, 0.5, 0.25]
+audio_snr_dbs: [20.0, 10.0, 0.0]
+desync_shifts_sec: [0.25, 0.5, 1.0]
+calibration_bins: 10
+holdout_generator: null
+max_error_examples: 25

@@ -1,0 +1,227 @@
+{
+  "metrics": {
+    "num_samples": 48,
+    "class_names": [
+      "BONAFIDE",
+      "SYNTHETIC_AUDIO_T2A",
+      "SYNTHETIC_AUDIO_V2A",
+      "SYNTHETIC_VIDEO_T2V",
+      "SYNTHETIC_AV"
+    ],
+    "accuracy": 0.479167,
+    "balanced_accuracy": 0.544444,
+    "macro_precision": 0.393333,
+    "macro_recall": 0.544444,
+    "macro_f1": 0.44693,
+    "weighted_f1": 0.41091,
+    "roc_auc_ovr_macro": 0.828466,
+    "pr_auc_macro": 0.598931,
+    "confusion_matrix": [
+      [
+        3,
+        2,
+        0,
+        1,
+        0
+      ],
+      [
+        5,
+        10,
+        0,
+        1,
+        2
+      ],
+      [
+        2,
+        8,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        4,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        6
+      ]
+    ],
+    "per_class": {
+      "BONAFIDE": {
+        "support": 6,
+        "precision": 0.3,
+        "recall": 0.5,
+        "f1": 0.375,
+        "roc_auc_ovr": 0.84127,
+        "pr_auc_ovr": 0.385582
+      },
+      "SYNTHETIC_AUDIO_T2A": {
+        "support": 18,
+        "precision": 0.5,
+        "recall": 0.555556,
+        "f1": 0.526316,
+        "roc_auc_ovr": 0.72037,
+        "pr_auc_ovr": 0.635709
+      },
+      "SYNTHETIC_AUDIO_V2A": {
+        "support": 12,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "roc_auc_ovr": 0.675926,
+        "pr_auc_ovr": 0.364865
+      },
+      "SYNTHETIC_VIDEO_T2V": {
+        "support": 6,
+        "precision": 0.666667,
+        "recall": 0.666667,
+        "f1": 0.666667,
+        "roc_auc_ovr": 0.936508,
+        "pr_auc_ovr": 0.746759
+      },
+      "SYNTHETIC_AV": {
+        "support": 6,
+        "precision": 0.5,
+        "recall": 1.0,
+        "f1": 0.666667,
+        "roc_auc_ovr": 0.968254,
+        "pr_auc_ovr": 0.861742
+      }
+    }
+  },
+  "auxiliary_metrics": {
+    "visual": {
+      "num_samples": 48,
+      "positive_count": 12,
+      "negative_count": 36,
+      "threshold": 0.5,
+      "accuracy": 0.875,
+      "balanced_accuracy": 0.916667,
+      "precision": 0.666667,
+      "recall": 1.0,
+      "f1": 0.8,
+      "macro_precision": 0.833333,
+      "macro_recall": 0.916667,
+      "macro_f1": 0.854545,
+      "roc_auc": 1.0,
+      "pr_auc": 1.0,
+      "confusion_matrix": [
+        [
+          30,
+          6
+        ],
+        [
+          0,
+          12
+        ]
+      ]
+    },
+    "audio": {
+      "num_samples": 48,
+      "positive_count": 36,
+      "negative_count": 12,
+      "threshold": 0.5,
+      "accuracy": 0.8125,
+      "balanced_accuracy": 0.763889,
+      "precision": 0.885714,
+      "recall": 0.861111,
+      "f1": 0.873239,
+      "macro_precision": 0.750549,
+      "macro_recall": 0.763889,
+      "macro_f1": 0.75662,
+      "roc_auc": 0.824074,
+      "pr_auc": 0.937601,
+      "confusion_matrix": [
+        [
+          8,
+          4
+        ],
+        [
+          5,
+          31
+        ]
+      ]
+    }
+  },
+  "metadata": {
+    "run_name": "suite_late_fusion",
+    "best_epoch": 3,
+    "calibration": {
+      "n_bins": 10,
+      "num_samples": 48,
+      "ece": 0.186626,
+      "mce": 0.840447,
+      "brier_score": 0.640118,
+      "bin_centers": [
+        0.05,
+        0.15,
+        0.25,
+        0.35,
+        0.45,
+        0.55,
+        0.65,
+        0.75,
+        0.85,
+        0.95
+      ],
+      "bin_accuracies": [
+        null,
+        null,
+        0.5,
+        0.181818,
+        0.611111,
+        0.454545,
+        1.0,
+        0.5,
+        0.0,
+        null
+      ],
+      "bin_confidences": [
+        null,
+        null,
+        0.239352,
+        0.344127,
+        0.432925,
+        0.557247,
+        0.684206,
+        0.76324,
+        0.840447,
+        null
+      ],
+      "bin_counts": [
+        0,
+        0,
+        2,
+        11,
+        18,
+        11,
+        3,
+        2,
+        1,
+        0
+      ]
+    },
+    "fusion_config": {
+      "fusion_type": "late",
+      "num_classes": 5,
+      "fusion_dim": 256,
+      "hidden_dim": 256,
+      "quality_dim": 8,
+      "dropout": 0.3,
+      "use_visual_branch": true,
+      "use_audio_branch": true,
+      "use_sync_branch": false,
+      "use_quality_gating": false,
+      "aux_loss_weight": 0.3,
+      "freeze_unimodal_encoders": true,
+      "freeze_sync_encoder": true
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "metrics": {
+    "num_samples": 48,
+    "positive_count": 12,
+    "negative_count": 36,
+    "threshold": 0.5,
+    "accuracy": 0.875,
+    "balanced_accuracy": 0.916667,
+    "precision": 0.666667,
+    "recall": 1.0,
+    "f1": 0.8,
+    "macro_precision": 0.833333,
+    "macro_recall": 0.916667,
+    "macro_f1": 0.854545,
+    "roc_auc": 1.0,
+    "pr_auc": 1.0,
+    "confusion_matrix": [
+      [
+        30,
+        6
+      ],
+      [
+        0,
+        12
+      ]
+    ]
+  },
+  "metadata": {
+    "run_name": "visual_cnn_gru_efficientnet",
+    "split": "val",
+    "best_epoch": 1,
+    "pos_weight": 3.0,
+    "model_config": {
+      "variant": "cnn_gru",
+      "backbone": "efficientnet",
+      "pretrained": false,
+      "embedding_dim": 512,
+      "freeze_backbone": false,
+      "dropout": 0.3,
+      "gru_hidden_size": 256,
+      "gru_num_layers": 2,
+      "gru_bidirectional": true,
+      "temporal_pooling": "attention",
+      "frame_chunk_size": 16
+    }
+  }
+}

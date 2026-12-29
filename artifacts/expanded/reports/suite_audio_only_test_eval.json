@@ -1,0 +1,44 @@
+{
+  "metrics": {
+    "num_samples": 48,
+    "positive_count": 36,
+    "negative_count": 12,
+    "threshold": 0.5,
+    "accuracy": 0.8125,
+    "balanced_accuracy": 0.763889,
+    "precision": 0.885714,
+    "recall": 0.861111,
+    "f1": 0.873239,
+    "macro_precision": 0.750549,
+    "macro_recall": 0.763889,
+    "macro_f1": 0.75662,
+    "roc_auc": 0.824074,
+    "pr_auc": 0.937601,
+    "confusion_matrix": [
+      [
+        8,
+        4
+      ],
+      [
+        5,
+        31
+      ]
+    ]
+  },
+  "metadata": {
+    "run_name": "suite_audio_only",
+    "split": "test",
+    "best_epoch": 5,
+    "checkpoint_path": "D:\\Projects\\deepshield-ai\\artifacts\\expanded\\checkpoints\\suite_audio_only_best.pt",
+    "model_config": {
+      "variant": "audio_cnn",
+      "n_mels": 80,
+      "base_channels": 32,
+      "embedding_dim": 256,
+      "dropout": 0.3,
+      "wav2vec2_model_name": "facebook/wav2vec2-base",
+      "wav2vec2_pretrained": true,
+      "freeze_feature_extractor": true
+    }
+  }
+}

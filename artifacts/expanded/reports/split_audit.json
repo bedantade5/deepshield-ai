@@ -1,0 +1,52 @@
+{
+  "total_samples": 1936,
+  "unique_groups": 242,
+  "split_counts": {
+    "train": 1360,
+    "val": 288,
+    "test": 288
+  },
+  "split_ratios_actual": {
+    "train": 0.7025,
+    "val": 0.1488,
+    "test": 0.1488
+  },
+  "class_counts_by_split": {
+    "train": {
+      "BONAFIDE": 170,
+      "SYNTHETIC_AUDIO_T2A": 510,
+      "SYNTHETIC_AUDIO_V2A": 340,
+      "SYNTHETIC_AV": 170,
+      "SYNTHETIC_VIDEO_T2V": 170
+    },
+    "val": {
+      "BONAFIDE": 36,
+      "SYNTHETIC_AUDIO_T2A": 108,
+      "SYNTHETIC_AUDIO_V2A": 72,
+      "SYNTHETIC_AV": 36,
+      "SYNTHETIC_VIDEO_T2V": 36
+    },
+    "test": {
+      "BONAFIDE": 36,
+      "SYNTHETIC_AUDIO_T2A": 108,
+      "SYNTHETIC_AUDIO_V2A": 72,
+      "SYNTHETIC_AV": 36,
+      "SYNTHETIC_VIDEO_T2V": 36
+    }
+  },
+  "group_counts_by_split": {
+    "train": 170,
+    "val": 36,
+    "test": 36
+  },
+  "group_id_source_counts": {
+    "video_source_id": 1936
+  },
+  "overlapping_groups_count": 0,
+  "overlapping_source_ids_count": 0,
+  "leakage_free": true,
+  "limitations": [
+    "VCapAV does not distribute an official Hugging Face split CSV; splits are grouped deterministically by source clip / video ID."
+  ],
+  "warnings": []
+}

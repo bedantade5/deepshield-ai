@@ -1,0 +1,212 @@
+{
+  "metrics": {
+    "num_samples": 48,
+    "class_names": [
+      "BONAFIDE",
+      "SYNTHETIC_AUDIO_T2A",
+      "SYNTHETIC_AUDIO_V2A",
+      "SYNTHETIC_VIDEO_T2V",
+      "SYNTHETIC_AV"
+    ],
+    "accuracy": 0.604167,
+    "balanced_accuracy": 0.655556,
+    "macro_precision": 0.548662,
+    "macro_recall": 0.655556,
+    "macro_f1": 0.573277,
+    "weighted_f1": 0.52903,
+    "roc_auc_ovr_macro": 0.870529,
+    "pr_auc_macro": 0.693826,
+    "confusion_matrix": [
+      [
+        5,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        4,
+        14,
+        0,
+        0,
+        0
+      ],
+      [
+        4,
+        8,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        4,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        6
+      ]
+    ],
+    "per_class": {
+      "BONAFIDE": {
+        "support": 6,
+        "precision": 0.384615,
+        "recall": 0.833333,
+        "f1": 0.526316,
+        "roc_auc_ovr": 0.888889,
+        "pr_auc_ovr": 0.491071
+      },
+      "SYNTHETIC_AUDIO_T2A": {
+        "support": 18,
+        "precision": 0.608696,
+        "recall": 0.777778,
+        "f1": 0.682927,
+        "roc_auc_ovr": 0.831481,
+        "pr_auc_ovr": 0.684473
+      },
+      "SYNTHETIC_AUDIO_V2A": {
+        "support": 12,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "roc_auc_ovr": 0.648148,
+        "pr_auc_ovr": 0.386842
+      },
+      "SYNTHETIC_VIDEO_T2V": {
+        "support": 6,
+        "precision": 1.0,
+        "recall": 0.666667,
+        "f1": 0.8,
+        "roc_auc_ovr": 0.992063,
+        "pr_auc_ovr": 0.948413
+      },
+      "SYNTHETIC_AV": {
+        "support": 6,
+        "precision": 0.75,
+        "recall": 1.0,
+        "f1": 0.857143,
+        "roc_auc_ovr": 0.992063,
+        "pr_auc_ovr": 0.958333
+      }
+    }
+  },
+  "auxiliary_metrics": {
+    "visual": {
+      "num_samples": 48,
+      "positive_count": 12,
+      "negative_count": 36,
+      "threshold": 0.5,
+      "accuracy": 1.0,
+      "balanced_accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "macro_precision": 1.0,
+      "macro_recall": 1.0,
+      "macro_f1": 1.0,
+      "roc_auc": 1.0,
+      "pr_auc": 1.0,
+      "confusion_matrix": [
+        [
+          36,
+          0
+        ],
+        [
+          0,
+          12
+        ]
+      ]
+    },
+    "audio": {
+      "num_samples": 48,
+      "positive_count": 36,
+      "negative_count": 12,
+      "threshold": 0.5,
+      "accuracy": 0.854167,
+      "balanced_accuracy": 0.791667,
+      "precision": 0.891892,
+      "recall": 0.916667,
+      "f1": 0.90411,
+      "macro_precision": 0.809582,
+      "macro_recall": 0.791667,
+      "macro_f1": 0.799881,
+      "roc_auc": 0.87037,
+      "pr_auc": 0.958563,
+      "confusion_matrix": [
+        [
+          8,
+          4
+        ],
+        [
+          3,
+          33
+        ]
+      ]
+    }
+  },
+  "metadata": {
+    "run_name": "suite_late_fusion",
+    "best_epoch": 3,
+    "calibration": {
+      "n_bins": 10,
+      "num_samples": 48,
+      "ece": 0.196429,
+      "mce": 0.726199,
+      "brier_score": 0.564564,
+      "bin_centers": [
+        0.05,
+        0.15,
+        0.25,
+        0.35,
+        0.45,
+        0.55,
+        0.65,
+        0.75,
+        0.85,
+        0.95
+      ],
+      "bin_accuracies": [
+        null,
+        null,
+        1.0,
+        0.48,
+        0.857143,
+        0.5,
+        1.0,
+        0.5,
+        null,
+        null
+      ],
+      "bin_confidences": [
+        null,
+        null,
+        0.273801,
+        0.35311,
+        0.426303,
+        0.542839,
+        0.666602,
+        0.752293,
+        null,
+        null
+      ],
+      "bin_counts": [
+        0,
+        0,
+        1,
+        25,
+        7,
+        8,
+        5,
+        2,
+        0,
+        0
+      ]
+    }
+  }
+}

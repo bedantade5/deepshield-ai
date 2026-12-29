@@ -1,0 +1,8 @@
+experiment,eval_scope,accuracy,balanced_accuracy,macro_precision,macro_recall,macro_f1,roc_auc,pr_auc,ece,brier_score,checkpoint_path,mean_modality_weights
+visual_only,binary_visual,0.875,0.916667,0.833333,0.916667,0.854545,1.0,1.0,,,D:\Projects\deepshield-ai\artifacts\expanded\checkpoints\suite_visual_only_best.pt,
+audio_only,binary_audio,0.8125,0.763889,0.750549,0.763889,0.75662,0.824074,0.937601,,,D:\Projects\deepshield-ai\artifacts\expanded\checkpoints\suite_audio_only_best.pt,
+late_fusion,5class_multimodal,0.479167,0.544444,0.393333,0.544444,0.44693,0.828466,0.598931,0.186626,0.640118,D:\Projects\deepshield-ai\artifacts\expanded\checkpoints\suite_late_fusion_best.pt,"[0.5, 0.5, 0.0]"
+concat_fusion,5class_multimodal,0.541667,0.6,0.547619,0.6,0.542352,0.859286,0.664014,0.160084,0.625735,D:\Projects\deepshield-ai\artifacts\expanded\checkpoints\suite_concat_fusion_best.pt,"[0.3333, 0.3333, 0.3333]"
+ragmf_no_sync,5class_multimodal,0.604167,0.616667,0.585621,0.616667,0.579048,0.853386,0.63,0.16333,0.590203,D:\Projects\deepshield-ai\artifacts\expanded\checkpoints\suite_ragmf_no_sync_best.pt,"[0.4382, 0.5618, 0.0]"
+ragmf_no_quality_gating,5class_multimodal,0.583333,0.616667,0.590303,0.616667,0.574508,0.841971,0.634821,0.210295,0.63487,D:\Projects\deepshield-ai\artifacts\expanded\checkpoints\suite_ragmf_no_quality_gating_best.pt,"[0.3427, 0.4967, 0.1605]"
+ragmf_full,5class_multimodal,0.604167,0.616667,0.585621,0.616667,0.579048,0.857209,0.642136,0.193684,0.593264,D:\Projects\deepshield-ai\artifacts\expanded\checkpoints\suite_ragmf_full_best.pt,"[0.3856, 0.4846, 0.1298]"

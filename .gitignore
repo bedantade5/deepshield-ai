@@ -1,0 +1,80 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Virtual environments & local env
+.venv/
+venv/
+env/
+.env
+.env.local
+
+# Testing & linters
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Data (never commit raw datasets, remote caches, processed tensors, or generated manifests)
+data/raw/
+data/cache/
+data/interim/
+data/processed/
+data/manifests/
+
+# Artifacts (checkpoints, logs, predictions, figures, reports)
+artifacts/checkpoints/
+artifacts/logs/
+artifacts/predictions/
+artifacts/figures/
+artifacts/reports/
+
+# Media & binary model weights anywhere in repo
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.webm
+*.wav
+*.mp3
+*.flac
+*.m4a
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.h5
+*.hdf5
+*.npy
+*.npz
+*.pkl
+
+# Next.js frontend dependencies and build outputs
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/.env*.local
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini

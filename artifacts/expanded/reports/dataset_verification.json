@@ -1,0 +1,23 @@
+{
+  "target": "D:\\Projects\\deepshield-ai\\data\\manifests\\vcapav_kling242_splits.csv",
+  "valid": true,
+  "checked_samples": 1936,
+  "missing_entries_count": 0,
+  "duplicate_sample_ids_count": 0,
+  "duplicate_paths_count": 0,
+  "split_leakage_detected": false,
+  "warnings": [],
+  "errors": [],
+  "details": {
+    "class_counts": {
+      "BONAFIDE": 242,
+      "SYNTHETIC_AUDIO_T2A": 726,
+      "SYNTHETIC_AUDIO_V2A": 484,
+      "SYNTHETIC_AV": 242,
+      "SYNTHETIC_VIDEO_T2V": 242
+    },
+    "storage_modes": {
+      "remote_hf_zip": 1936
+    }
+  }
+}

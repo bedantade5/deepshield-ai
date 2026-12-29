@@ -1,0 +1,6 @@
+# Log-Mel Spectrogram CNN Audio Detector Configuration
+variant: audio_cnn
+n_mels: 80
+base_channels: 32
+embedding_dim: 256
+dropout: 0.3

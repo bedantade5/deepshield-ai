@@ -1,0 +1,12 @@
+# Visual CNN + Temporal GRU Configuration
+variant: cnn_gru
+backbone: xception
+pretrained: true
+embedding_dim: 512
+freeze_backbone: false
+dropout: 0.3
+gru_hidden_size: 256
+gru_num_layers: 2
+gru_bidirectional: true
+temporal_pooling: attention
+frame_chunk_size: 16

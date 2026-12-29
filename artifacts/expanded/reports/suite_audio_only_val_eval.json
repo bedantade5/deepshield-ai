@@ -1,0 +1,44 @@
+{
+  "metrics": {
+    "num_samples": 48,
+    "positive_count": 36,
+    "negative_count": 12,
+    "threshold": 0.5,
+    "accuracy": 0.854167,
+    "balanced_accuracy": 0.791667,
+    "precision": 0.891892,
+    "recall": 0.916667,
+    "f1": 0.90411,
+    "macro_precision": 0.809582,
+    "macro_recall": 0.791667,
+    "macro_f1": 0.799881,
+    "roc_auc": 0.87037,
+    "pr_auc": 0.958563,
+    "confusion_matrix": [
+      [
+        8,
+        4
+      ],
+      [
+        3,
+        33
+      ]
+    ]
+  },
+  "metadata": {
+    "run_name": "suite_audio_only",
+    "split": "val",
+    "best_epoch": 5,
+    "pos_weight": 0.3333333333333333,
+    "model_config": {
+      "variant": "audio_cnn",
+      "n_mels": 80,
+      "base_channels": 32,
+      "embedding_dim": 256,
+      "dropout": 0.3,
+      "wav2vec2_model_name": "facebook/wav2vec2-base",
+      "wav2vec2_pretrained": true,
+      "freeze_feature_extractor": true
+    }
+  }
+}

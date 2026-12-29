@@ -1,0 +1,23 @@
+# Training Configuration for 5-Class VCapAV Multimodal Fusion Models
+epochs: 25
+batch_size: 8
+num_workers: 0
+learning_rate: 0.0002
+weight_decay: 0.0001
+optimizer: adamw
+scheduler: cosine
+scheduler_step_size: 5
+scheduler_gamma: 0.5
+min_lr: 0.000001
+early_stopping_patience: 6
+early_stopping_min_delta: 0.0001
+monitor_metric: val_macro_f1
+monitor_mode: max
+use_class_weights: true
+pos_weight_cap: 10.0
+label_smoothing: 0.05
+grad_clip_norm: 1.0
+use_amp: false
+device: auto
+seed: 42
+decision_threshold: 0.5

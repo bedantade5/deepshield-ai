@@ -1,0 +1,112 @@
+# Expanded VCapAV Dataset Configuration (All 242 Kling T2V/AV Source Groups + Paired BONAFIDE/T2A/V2A)
+# Preserves existing 132-sample manifests (vcapav_manifest.csv / vcapav_splits.csv) untouched.
+
+dataset_name: VCapAV
+dataset_root: null
+
+video_extensions:
+  - .mp4
+  - .avi
+  - .mov
+  - .mkv
+  - .webm
+
+audio_extensions:
+  - .wav
+  - .flac
+  - .mp3
+  - .m4a
+
+default_manifest_name: vcapav_kling242_manifest.csv
+default_split_manifest_name: vcapav_kling242_splits.csv
+
+include_kling_t2v: true
+prioritize_all_kling: true
+max_source_ids: 242
+
+ignore_directories:
+  - .git
+  - __pycache__
+  - .ipynb_checkpoints
+
+remote:
+  repo_id: WailyWang/VCapAV
+  revision: main
+  zenodo_record_url: https://zenodo.org/records/15498946
+  access_mode: remote_stream
+  cache_dir: data/cache/vcapav
+  max_cache_gb: 5.0
+  max_cached_files: null
+  max_retries: 4
+  retry_backoff_sec: 1.5
+  request_timeout_sec: 60.0
+  token_env_var: HF_TOKEN
+  archives:
+    real_video:
+      archive_path: VGGsound_test_14923_video_cut.zip
+      modality: video
+      category: BONAFIDE
+      generator: real
+      paradigm: real
+    real_audio:
+      archive_path: VGGsound_test_14923_audio_cut.zip
+      modality: audio
+      category: BONAFIDE
+      generator: real
+      paradigm: real
+    t2a_audioldm1:
+      archive_path: T2A/audioLDM1_audio_cut.zip
+      modality: audio
+      category: SYNTHETIC_AUDIO_T2A
+      generator: audioldm1
+      paradigm: T2A
+    t2a_audioldm2:
+      archive_path: T2A/audioLDM2_audio_cut.zip
+      modality: audio
+      category: SYNTHETIC_AUDIO_T2A
+      generator: audioldm2
+      paradigm: T2A
+    t2a_audiocraft:
+      archive_path: T2A/audiocraft_audio_cut.zip
+      modality: audio
+      category: SYNTHETIC_AUDIO_T2A
+      generator: audiocraft
+      paradigm: T2A
+    v2a_mapper:
+      archive_path: V2A/V2A_mapper_audio_cut.zip
+      modality: audio
+      category: SYNTHETIC_AUDIO_V2A
+      generator: v2a_mapper
+      paradigm: V2A
+    v2a_mlp:
+      archive_path: V2A/V2A_mlp_audio_cut.zip
+      modality: audio
+      category: SYNTHETIC_AUDIO_V2A
+      generator: v2a_mlp
+      paradigm: V2A
+    v2a_mlp_kling:
+      archive_path: V2A/V2A_MLP_Kling.zip
+      modality: audio
+      category: SYNTHETIC_AV
+      generator: v2a_mlp_kling
+      paradigm: V2A
+      stem_suffix: _0
+    t2v_kling:
+      archive_path: T2V/T2V_Kling.zip
+      modality: video
+      category: SYNTHETIC_VIDEO_T2V
+      generator: kling_t2v
+      paradigm: T2V
+
+splitting:
+  train_ratio: 0.70
+  val_ratio: 0.15
+  test_ratio: 0.15
+  seed: 42
+  stratify_by: label
+  group_priority:
+    - video_source_id
+    - source_id
+    - filename_stem
+    - sample_id
+  allow_fallback_grouping: true
